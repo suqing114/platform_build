@@ -573,6 +573,8 @@ PRODUCT_PACKAGES += \
     kernel-lifetimes.xml
 
 # Packages included only for eng or userdebug builds, previously debug tagged
+# liuqin: omit AOSP debug su; root management is supplied separately.
+# Magisk path selection is version-dependent. See system/xbin fs_config.
 PRODUCT_PACKAGES_DEBUG := \
     adevice_fingerprint \
     arping \
@@ -601,7 +603,6 @@ PRODUCT_PACKAGES_DEBUG := \
     ss \
     start_with_lockagent \
     strace \
-    su \
     sanitizer-status \
     tracepath \
     tracepath6 \
